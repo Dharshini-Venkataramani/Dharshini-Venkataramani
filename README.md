@@ -24,7 +24,7 @@
 - 🤖 [AI Resume Analyzer](https://github.com/Dharshini-Venkataramani/resume_fit_analyzer): Dual-mode RAG app (LangChain, Chroma) for resume-to-job fit matching and rubric-based critique, with a tool-calling agent extension. Evaluated on 8 real postings (75% matching accuracy); documented and fixed 6 LLM scoring reliability issues.
 - 🚲 [Citi Bike NYC: Cost-Sensitive Demand Prediction](https://github.com/Dharshini-Venkataramani/citi_bike_system_project): LightGBM (Optuna-tuned) model with a 36.8% operational cost reduction over 720 hours of live-style evaluation, on an Airflow, Spark and Iceberg pipeline. Deployed to AWS EC2 with a FastAPI backend and Streamlit frontend.
 - 🧠 [Conversational Intent Classifier](https://github.com/Dharshini-Venkataramani/intent_classifier_pytorch): PyTorch intent classifier with MLflow experiment tracking (6 runs, 85.7% accuracy), deployed via FastAPI and Docker with a Streamlit UI.
-- 📚 Ask Inglis (private client project): RAG tutor chatbot with multi-turn memory, lecture citations, human-in-the-loop review, and a notes-grounded quiz generator, deployed with Docker and nginx.
+- 📚 Ask Inglis: RAG tutor chatbot with multi-turn memory, lecture citations, human-in-the-loop review, and a notes-grounded quiz generator, deployed with Docker and nginx.
 - 🤝 Agentic AI Research Assistant: Multi-agent RAG system on IBM watsonx Orchestrate. 3rd place, IBM SkillsBuild Agentic AI Hackathon.
 - ✈️ [Airline Passenger Satisfaction Prediction](https://github.com/Dharshini-Venkataramani/airline_passenger_satisfaction): Multi-model classification (XGBoost, LightGBM) with F1 of about 0.95, plus chi-square and t-test hypothesis testing.
 
